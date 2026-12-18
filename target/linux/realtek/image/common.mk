@@ -145,7 +145,7 @@ define Device/zyxel_zynos
 	pad-to 64k | \
 	append-rootfs | \
 	pad-rootfs | \
-	check-size | \
-	zynos-firmware
+	zynos-firmware | \
+	check-size
   IMAGE/sysupgrade.bin := $$(IMAGE/factory.bin) | append-metadata
 endef
